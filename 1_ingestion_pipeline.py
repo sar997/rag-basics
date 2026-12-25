@@ -2,11 +2,26 @@ import os
 from pathlib import Path
 from langchain_community.document_loaders import TextLoader, DirectoryLoader
 from langchain_text_splitters import CharacterTextSplitter
-from langchain_openai import OpenAIEmbeddings
+
+#from langchain_openai import OpenAIEmbeddings
+from langchain_huggingface import HuggingFaceEmbeddings
+
 from langchain_chroma import Chroma
 from dotenv import load_dotenv
 
 load_dotenv()
+
+CHROMA_DB_PATH = os.getenv(
+    "CHROMA_DB_PATH",
+    "db/chroma_db_huggingface"
+)
+
+EMBEDDING_MODEL = os.getenv(
+    "EMBEDDING_MODEL",
+    "sentence-transformers/all-MiniLM-L6-v2"
+)
+
+EMBEDDING_DEVICE = os.getenv("EMBEDDING_DEVICE", "cpu")
 
 #Load all documents
 def load_documents(docs_path="docs"):
@@ -67,11 +82,21 @@ def split_documents(documents, chunk_size=1000, chunk_overlap=0):
     return chunks
 
 #Embedding the chunks
-def create_vector_store(chunks, persist_directory="db/chroma_db"):
+def create_vector_store(chunks, persist_directory=CHROMA_DB_PATH):
     """Create and persist ChromaDB vector store"""
     print("Creating embeddings and storing in ChromaDB...")
 
-    embedding_model = OpenAIEmbeddings(model="text-embedding-3-small")
+    #embedding_model = OpenAIEmbeddings(model="text-embedding-3-small")
+    embedding_model = HuggingFaceEmbeddings(
+        model_name=EMBEDDING_MODEL,  #"sentence-transformers/all-MiniLM-L6-v2",
+        model_kwargs={
+            "device":EMBEDDING_DEVICE #"cpu"
+        },
+        encode_kwargs={
+            "normalize_embeddings": True
+        }
+    )
+
 
     # Create ChromaDB vector store
     print("--- Creating vector store ---")

@@ -1,19 +1,47 @@
+
 name: rag-basics
 
 services:
   python:
     build: .
+    container_name: rag-basics-python
+    working_dir: /workspace
+
     volumes:
       - .:/workspace
+      - rag-basics-venv:/opt/venv
+      - huggingface-cache:/opt/huggingface
+
+    environment:
+      HF_HOME: /opt/huggingface
+      PYTHONUNBUFFERED: "1"
+      PATH: /opt/venv/bin:/usr/local/bin:/usr/bin:/bin
+
+      # Enable after the first successful model download
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+
+    command: ["sleep", "infinity"]
+
+    stdin_open: true
+    tty: true
 
   chroma:
     profiles: [server]
     build: .
+
     command: ["chroma", "run", "--host", "0.0.0.0", "--port", "8000", "--path", "/data"]
+
     ports:
       - "127.0.0.1:8765:8000"
+
     volumes:
       - chroma_server_data:/data
 
 volumes:
+  rag-basics-venv:
+    external: true
+
+  huggingface-cache:
+
   chroma_server_data:
