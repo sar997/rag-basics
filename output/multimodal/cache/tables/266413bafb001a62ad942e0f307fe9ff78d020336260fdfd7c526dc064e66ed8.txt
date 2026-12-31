@@ -1,0 +1,12 @@
+**Summary of Table (RAG‑ready)**  
+
+| Item | Details | Price |
+|------|---------|-------|
+| **MedEvac Voucher** | Quantity: 1 Voucher | **USD 25.00** |
+| **Kigali – Gorilla Nest Meet & Greet On Arrival** | • Passenger: 1 <br>• Airline & Flight No.: Indigo – 1G123 <br>• Arrival Date & Time: Sat, 12 Dec 2026, 07:30 | **USD 60.00** |
+
+*Key points for quick reference:*  
+- Two distinct services listed.  
+- Prices are in USD.  
+- Flight details include airline name, flight number, and exact arrival datetime.  
+- No status or booking reference numbers are provided.

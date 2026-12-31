@@ -24,3 +24,9 @@ python-dotenv
 
 # Agentic workflows
 langgraph
+
+langchain-experimental
+
+unstructured[pdf]
+pillow
+python-magic

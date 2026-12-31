@@ -1,0 +1,63 @@
+{
+  "version": 1,
+  "documents": {
+    "docs/MG-Bookings-CH-4T8ZM6.pdf": {
+      "sha256": "7b0e597fa39c5f63989832a2d55ee0fce400b6cea7be8a4f3433efbb3e81f0cb",
+      "settings": {
+        "pipeline_version": "v2",
+        "extraction_version": "v1",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "normalize_embeddings": true,
+        "text_model": "openai/gpt-oss-20b",
+        "vision_model": "qwen/qwen3.8-27b",
+        "table_cache_version": "table-summary-v1",
+        "image_cache_version": "image-summary-v1",
+        "table_max_tokens": 900,
+        "vision_max_tokens": 600,
+        "database": "/workspace/db/chroma_db_multimodal",
+        "collection": "multimodal_rag"
+      },
+      "ids": [
+        "fbe9cc7bdb6741a69623edf03c8f437758a2cf097c346eb7f137bbf88935167b",
+        "08b08f1e4e490d8f6e8906238b030948835121117e2ca0fa9174887d4a028cb0",
+        "167e8b93811b3270cbc3da99da50130a2c9038789cfc6d7d22103c002a9dd76a",
+        "d21a5b50fd97429e9343e56a76aa53591f31acc899467c0b5f925ab23c7d89f6"
+      ],
+      "chunks": 4,
+      "output_path": "output/multimodal/documents/MG-Bookings-CH-4T8ZM6.pdf/v1-7b0e597fa39c5f63989832a2d55ee0fce400b6cea7be8a4f3433efbb3e81f0cb"
+    },
+    "docs/CH-KT5SRD.pdf": {
+      "sha256": "680775b117f2f606bfb35281e63f0f9e686f3267e173f6fdd9c55c3e6b2e3d82",
+      "settings": {
+        "pipeline_version": "v2",
+        "extraction_version": "v1",
+        "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+        "normalize_embeddings": true,
+        "text_model": "openai/gpt-oss-20b",
+        "vision_model": "qwen/qwen3.8-27b",
+        "table_cache_version": "table-summary-v1",
+        "image_cache_version": "image-summary-v1",
+        "table_max_tokens": 900,
+        "vision_max_tokens": 600,
+        "database": "/workspace/db/chroma_db_multimodal",
+        "collection": "multimodal_rag"
+      },
+      "ids": [
+        "8be9a441ec8f3136ba00c88a6cc0bd9b5fc84401e03e194d9f3520bc995a99f8",
+        "bead15860525ff548957dd32f62f5c3feaf05087d7aea43a1cd2e61d226caab0",
+        "f73b8199c6306900631d77d6a6107f96bdde022d1736c622bbbe61cf31f7fb58",
+        "934f67a7d573de0b22096d6418159176da4b090c92965c1807e47fdf137f0922",
+        "bdafd202112af798e561623c266a9407460d659074fc8f2994b28b80c131a286",
+        "52523dec6a6492738cfa9ca27a63115100e8b83c97868d1044435a80633711ed",
+        "ea23c00dabc24a4c7d8ae036a253e668d7104e360482634ef7754df3bb19fe9e",
+        "1302ae261ea0f5b7d2ac0aeeb5c0532e1691d2a1d426310afdb7eebca4db57dd",
+        "57e726e9801fc0f727da6249a783fb9ecdf0de89733280b68bfa80f132fe60a0",
+        "16856955a71202448c901e9082a221bf998ce236c08a02dc8ec9e7f34bd8aa4b",
+        "ab6d2fd8669145ecdab7a6c7b5ca59b87b8983283a92cb8d85119e3fe06f5619",
+        "b2f701026cc156f0eea3d3f6fda50430f2d390021a6852e7b386fe09cf8030d4"
+      ],
+      "chunks": 12,
+      "output_path": "output/multimodal/documents/CH-KT5SRD.pdf/v1-680775b117f2f606bfb35281e63f0f9e686f3267e173f6fdd9c55c3e6b2e3d82"
+    }
+  }
+}

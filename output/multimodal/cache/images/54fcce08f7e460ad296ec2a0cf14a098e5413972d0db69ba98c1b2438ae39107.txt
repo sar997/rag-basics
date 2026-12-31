@@ -1,0 +1,13 @@
+This image is a digital interface screenshot, not a scientific diagram. It displays a confirmed travel itinerary from "Kigali" to "Gorilla Nest."
+
+**Key Components:**
+*   **Route:** Kigali to Gorilla Nest.
+*   **Status:** "CONFIRMED."
+*   **Duration:** 27 minutes.
+*   **Type:** "Direct."
+*   **Vehicle/Service:** "Ultra Star 119 - US119" (indicated by a bus icon).
+*   **Departure:** Kigali at 08:00 on Sat, 12 Dec 2026.
+*   **Arrival:** Gorilla Nest at 08:27 on Sat, 12 Dec 2026.
+
+**Visual Structure:**
+A horizontal blue arrow connects the departure and arrival times, labeled "27 min," indicating the travel duration. The layout is linear, showing a direct path. There are no scientific data, mathematical notations, or complex relationships depicted. The content is purely logistical.

@@ -1,0 +1,12 @@
+**Table Summary**
+
+| Description          | Amount (USD) |
+|----------------------|--------------|
+| Base Fare            | 3,328.00     |
+| MedEvac Price        | +25.00       |
+| Meet & Greet Price   | +60.00       |
+
+*Key points:*  
+- Base fare is USD 3,328.00.  
+- Additional MedEvac fee is USD 25.00.  
+- Additional Meet & Greet fee is USD 60.00.

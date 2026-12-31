@@ -1,0 +1,12 @@
+**Table Summary**
+
+| Booking Name | Name                | Email                     | Phone Number      |
+|---------------|---------------------|---------------------------|-------------------|
+| SGBBB         | Reservation Team One| sarveshb@techaffinity.com | +250 2234456677   |
+
+- **Booking Name**: SGBBB  
+- **Name**: Reservation Team One  
+- **Email**: sarveshb@techaffinity.com  
+- **Phone Number**: +250 2234456677  
+
+This concise table captures all provided data for quick reference.
